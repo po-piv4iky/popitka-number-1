@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "es2020", // На какой стандарт JS компилируем
+    "module": "commonjs", // CommonJS для Node.js
+    "rootDir": "./src", // Исходники лежат в src
+    "outDir": "./dist", // Скомпилированные файлы попадут в dist
+    "esModuleInterop": true, // Чтобы можно было импортировать CommonJS как ES модули
+    "strict": true, // Включает строгую проверку типов
+    "skipLibCheck": true, // Не проверять типы библиотек в node_modules
+    "baseUrl": "./src", 
+        "paths": {
+      "@/*": ["*"] // Алиас @/ → src/
+    }
+  },
+  "include": ["src/**/*"], // Всё из src будет компилироваться
+  "exclude": ["node_modules", "**/*.test.ts"] // Исключаем тесты и библиотеки
+}
